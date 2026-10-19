@@ -167,3 +167,8 @@ html{background:#f7fbfc}body{background:#f7fbfc}button:focus-visible,a:focus-vis
 @media(max-width:800px){.route-photo-grid{grid-template-columns:1fr 1fr}}
 @media(max-width:470px){.route-photo-grid{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){.route-photo-grid img{transition:none}}
+
+/* Testimony media: keep the vertical source video intimate, legible and easy to watch. */
+.testimony-showcase__video-wrap{display:grid;justify-items:center;gap:10px}.testimony-showcase__video{display:block;width:min(100%,220px);aspect-ratio:368/592;object-fit:cover;background:#08132f;border:1px solid rgba(189,245,240,.35);box-shadow:0 14px 28px rgba(4,16,48,.28)}.testimony-showcase__video-caption{color:#bdf5f0;font-size:9px;font-weight:700;letter-spacing:.1em;text-align:center;text-transform:uppercase}.route-testimony-video{display:grid;justify-items:center;gap:9px;margin:24px 0 26px}.route-testimony-video video{display:block;width:min(100%,220px);aspect-ratio:368/592;object-fit:cover;background:#08132f;border:1px solid rgba(189,245,240,.35);box-shadow:0 14px 28px rgba(4,16,48,.28)}.route-testimony-video span{color:#bdf5f0;font-size:9px;font-weight:700;letter-spacing:.1em;text-align:center;text-transform:uppercase}
+
+.testimony-panel__video-wrap{display:grid;justify-items:center;gap:8px;margin:18px 0 20px}.testimony-panel__video{display:block;width:min(100%,180px);aspect-ratio:368/592;object-fit:cover;background:#08132f;border:1px solid rgba(189,245,240,.35)}.testimony-panel__video-wrap span{color:#bdf5f0;font-size:8px;font-weight:700;letter-spacing:.09em;text-align:center;text-transform:uppercase}

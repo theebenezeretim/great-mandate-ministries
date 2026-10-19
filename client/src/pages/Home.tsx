@@ -61,6 +61,7 @@ const outreachFocus = [
 ];
 
 const sermonLibraryUrl = "https://drive.google.com/drive/folders/1WaCH1Fa4zYt1rMyh223pfmOxmfeKUF8K";
+const testimonyVideo = { src: "/videos/testimony-2026.mp4", poster: "/videos/testimony-2026-poster.jpg" };
 
 const sermons = [
   { title: "Wonders of Sowing into Kingdom Advancement Endeavours", href: "https://drive.google.com/file/d/1WlpeNHHjbj37OVms9cIxJB4xSl0zxHgE/view?usp=sharing" },
@@ -199,8 +200,11 @@ export default function Home() {
 
         <section className="testimony-showcase" aria-labelledby="testimony-showcase-title">
           <div className="container testimony-showcase__layout">
-            <div className="testimony-showcase__title"><p className="eyebrow"><span />Testimonies</p><h2 id="testimony-showcase-title">What God is doing through the mandate.</h2><p>Verified testimonies from the ministry community will be shared here as they are received.</p></div>
-            <div className="testimony-showcase__action"><Quote size={31} /><p>Has God touched your life through a prayer, outreach or message?</p><button className="button button--royal" onClick={() => scrollTo("prayer")}>Share Your Testimony <ArrowRight size={17} /></button></div>
+            <div className="testimony-showcase__title"><p className="eyebrow"><span />Testimonies</p><h2 id="testimony-showcase-title">What God is doing through the mandate.</h2><p>Watch a testimony shared with the ministry community, then share what God has done in your own life.</p></div>
+            <div className="testimony-showcase__action">
+              <div className="testimony-showcase__video-wrap"><video className="testimony-showcase__video" controls preload="metadata" poster={testimonyVideo.poster} playsInline aria-label="A testimony shared with The Great Mandate Outreach Ministries"><source src={testimonyVideo.src} type="video/mp4" />Your browser does not support the video player.</video><span className="testimony-showcase__video-caption">A testimony from the ministry community</span></div>
+              <p>Has God touched your life through a prayer, outreach or message?</p><button className="button button--royal" onClick={() => scrollTo("prayer")}>Share Your Testimony <ArrowRight size={17} /></button>
+            </div>
           </div>
         </section>
 
@@ -297,7 +301,7 @@ export default function Home() {
             <div><SectionIntro eyebrow="Prayer & testimony" title="We believe God still answers."><p>Bring your request in confidence, or share what God has done so that others may be encouraged.</p></SectionIntro><div className="prayer-note"><Sparkles size={18} /><p>Prayer requests submitted here are not treated as private and may be shared with the prayer team for agreement in prayer.</p></div></div>
             <div className="prayer-tabs">
               <div className="form-panel form-panel--light"><p className="pastoral-kicker">A place of agreement</p><p className="form-panel__title">Send a Prayer Request</p><p className="form-panel__reassurance">We will stand with you in faith and prayer.</p><MandateForm formName="Prayer Request" submitLabel="Bring this request in prayer" compact><Field label="Name (optional)"><input name="name" placeholder="Your name" /></Field><Field label="Email or WhatsApp"><input name="contact" required placeholder="How can we follow up?" /></Field><Field label="Prayer request"><textarea name="prayer_request" rows={4} required placeholder="Share your request here" /></Field><label className="simple-check"><input name="anonymous" type="checkbox" /><span>Submit anonymously</span></label></MandateForm></div>
-              <div className="testimony-panel"><p className="form-panel__title">Testimonies</p><p className="testimony-panel__copy">Have you experienced a testimony through this ministry?</p><details><summary>Share Your Testimony <ArrowRight size={16} /></summary><MandateForm formName="Testimony" submitLabel="Share testimony" compact><Field label="Name"><input name="name" placeholder="Your name" /></Field><Field label="Your testimony"><textarea name="testimony" rows={4} required placeholder="Tell us what God has done" /></Field></MandateForm></details><div className="testimony-empty"><Quote size={20} /><span>Testimony coming soon</span></div><div className="testimony-empty"><Quote size={20} /><span>Testimony coming soon</span></div></div>
+              <div className="testimony-panel"><p className="form-panel__title">Testimonies</p><p className="testimony-panel__copy">Watch a testimony from the ministry community, then share what God has done.</p><div className="testimony-panel__video-wrap"><video className="testimony-panel__video" controls preload="metadata" poster={testimonyVideo.poster} playsInline aria-label="A testimony shared with The Great Mandate Outreach Ministries"><source src={testimonyVideo.src} type="video/mp4" />Your browser does not support the video player.</video><span>Verified testimony · shared with permission</span></div><details><summary>Share Your Testimony <ArrowRight size={16} /></summary><MandateForm formName="Testimony" submitLabel="Share testimony" compact><Field label="Name"><input name="name" placeholder="Your name" /></Field><Field label="Your testimony"><textarea name="testimony" rows={4} required placeholder="Tell us what God has done" /></Field></MandateForm></details></div>
             </div>
           </div>
         </section>
