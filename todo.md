@@ -71,3 +71,6 @@
 
 - [x] Add the supplied testimony video with a poster frame to the homepage testimony showcase and the dedicated Prayer & Testimonies page.
 - [x] Serve the MP4 from the Vercel build and verify the media asset is included in the production build.
+## Subheading Marker Cleanup
+
+- [x] Remove decorative dash and rule markers from all eyebrow and routed subheadings while preserving the existing labels.

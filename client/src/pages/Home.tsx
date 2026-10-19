@@ -93,7 +93,7 @@ const routeMap: Record<string, string> = {
 function SectionIntro({ eyebrow, title, children, light = false }: { eyebrow: string; title: string; children?: React.ReactNode; light?: boolean }) {
   return (
     <div className={`section-intro ${light ? "section-intro--light" : ""}`}>
-      <p className="eyebrow"><span />{eyebrow}</p>
+      <p className="eyebrow">{eyebrow}</p>
       <h2>{title}</h2>
       {children ? <div className="section-intro__copy">{children}</div> : null}
     </div>
@@ -157,7 +157,7 @@ export default function Home() {
           <div className="hero__line" />
           <div className="hero__content container">
             <div className="hero__copy">
-              <p className="eyebrow eyebrow--hero"><span />Welcome to</p>
+              <p className="eyebrow eyebrow--hero">Welcome to</p>
               <h1 id="hero-title">The Great Mandate <em>Outreach Ministries</em></h1>
               <p className="hero__lead">Advancing the Gospel of Christ. Bringing joy and solace to humanity in all spheres of life.</p>
               <p className="hero__scripture">James 1:27</p>
@@ -172,7 +172,7 @@ export default function Home() {
 
         <section className="online-invitation" aria-label="Join the mission">
           <div className="container online-invitation__layout">
-            <div><p className="eyebrow"><span />Walk with the mission</p><h2>Join us in carrying the Gospel into places where hope is needed.</h2></div>
+            <div><p className="eyebrow">Walk with the mission</p><h2>Join us in carrying the Gospel into places where hope is needed.</h2></div>
             <div className="online-invitation__actions"><p>Become part of the prayer, giving and service behind every outreach.</p><div><button className="button button--royal" onClick={() => scrollTo("involved")}>Partner with the Mission <ArrowRight size={17} /></button><button className="button button--outline-blue" onClick={() => scrollTo("events")}>See Outreach Updates <ArrowUpRight size={17} /></button></div></div>
           </div>
         </section>
@@ -180,7 +180,7 @@ export default function Home() {
         <section id="mandate" className="mandate-section journey-section" data-journey="The mandate">
           <div className="container mandate-grid">
             <div className="mandate-scripture" style={{ backgroundImage: `url(${assets.texture})` }}>
-              <p className="eyebrow"><span />Our guiding scripture</p>
+              <p className="eyebrow">Our guiding scripture</p>
               <Quote className="quote-mark" size={44} />
               <blockquote>“Pure and undefiled religion before God the Father is this: to look after orphans and widows in their distress...”</blockquote>
               <p className="scripture-ref">James 1:27</p>
@@ -200,7 +200,7 @@ export default function Home() {
 
         <section className="testimony-showcase" aria-labelledby="testimony-showcase-title">
           <div className="container testimony-showcase__layout">
-            <div className="testimony-showcase__title"><p className="eyebrow"><span />Testimonies</p><h2 id="testimony-showcase-title">What God is doing through the mandate.</h2><p>Watch a testimony shared with the ministry community, then share what God has done in your own life.</p></div>
+            <div className="testimony-showcase__title"><p className="eyebrow">Testimonies</p><h2 id="testimony-showcase-title">What God is doing through the mandate.</h2><p>Watch a testimony shared with the ministry community, then share what God has done in your own life.</p></div>
             <div className="testimony-showcase__action">
               <div className="testimony-showcase__video-wrap"><video className="testimony-showcase__video" controls preload="metadata" poster={testimonyVideo.poster} playsInline aria-label="A testimony shared with The Great Mandate Outreach Ministries"><source src={testimonyVideo.src} type="video/mp4" />Your browser does not support the video player.</video><span className="testimony-showcase__video-caption">A testimony from the ministry community</span></div>
               <p>Has God touched your life through a prayer, outreach or message?</p><button className="button button--royal" onClick={() => scrollTo("prayer")}>Share Your Testimony <ArrowRight size={17} /></button>
@@ -209,7 +209,7 @@ export default function Home() {
         </section>
 
         <section className="ministry-arms-section" aria-labelledby="ministry-arms-title">
-          <div className="container"><div className="ministry-arms-heading"><div><p className="eyebrow"><span />Get involved</p><h2 id="ministry-arms-title">Ministry Arms</h2></div><p>Different expressions of one calling: making Christ known through love in action.</p></div><div className="ministry-arms-grid">{ministryArms.map((arm) => <button className="ministry-arm-card" key={arm.title} onClick={() => scrollTo("involved")}><h3>{arm.title}</h3><p>{arm.description}</p><ArrowUpRight size={21} /></button>)}</div></div>
+          <div className="container"><div className="ministry-arms-heading"><div><p className="eyebrow">Get involved</p><h2 id="ministry-arms-title">Ministry Arms</h2></div><p>Different expressions of one calling: making Christ known through love in action.</p></div><div className="ministry-arms-grid">{ministryArms.map((arm) => <button className="ministry-arm-card" key={arm.title} onClick={() => scrollTo("involved")}><h3>{arm.title}</h3><p>{arm.description}</p><ArrowUpRight size={21} /></button>)}</div></div>
         </section>
 
         <section id="about" className="story-section journey-section" data-journey="Called to serve">
@@ -217,7 +217,7 @@ export default function Home() {
           <div className="container story-layout">
             <div className="story-label"><p>Our Story</p><span>2024 — now</span></div>
             <div className="story-copy">
-              <p className="eyebrow"><span />Called to serve</p>
+              <p className="eyebrow">Called to serve</p>
               <h2>A vision received in prayer, then carried into the world.</h2>
               <p>After five years of faithful service in another ministry, Pastor Solomon Ufuoma felt an unrelenting call from God. He stepped away, went into prayer and waited on the Lord. It was in that place of waiting that the vision for The Great Mandate Outreach Ministries was given.</p>
               <p>The first outreach was held on 10 October 2024, marking the beginning of a ministry committed to seeing Christ glorified through compassionate works.</p>
@@ -240,7 +240,7 @@ export default function Home() {
               <div className="founder-image-block__quote">“A costly call is still worth obeying.”</div>
             </div>
             <article className="founder-copy">
-              <p className="eyebrow eyebrow--gold"><span />Meet the founder</p>
+              <p className="eyebrow eyebrow--gold">Meet the founder</p>
               <h2>Pastor Solomon Ufuoma</h2>
               <p className="founder-meta">Born 31 May 1984 · Agbarho, Ughelli North LGA, Delta State</p>
               <p>A man of deep faith, Pastor Solomon believes strongly in Jesus Christ, in the power of faith, and in the prosperity God has ordained for His people. He left a comfortable place of service to answer an uncompromising call to ministry.</p>
@@ -272,7 +272,7 @@ export default function Home() {
         <section id="involved" className="involved-section journey-section" data-journey="Walk with us">
           <div className="container involved-layout">
             <div className="involved-copy">
-              <p className="eyebrow eyebrow--gold"><span />Get involved</p>
+              <p className="eyebrow eyebrow--gold">Get involved</p>
               <h2>There is a place for your hands, heart and prayer.</h2>
               <p>Partner with the vision by standing in prayer, giving toward outreaches, serving on the ground or becoming part of the ministry family.</p>
               <div className="participation-options"><span><HeartHandshake size={17} />Prayer</span><span><HandCoins size={17} />Giving</span><span><UsersRound size={17} />Serving</span></div>
@@ -308,7 +308,7 @@ export default function Home() {
 
         <section id="events" className="events-section journey-section" data-journey="Gather in hope">
           <div className="container events-layout">
-            <div className="events-heading"><p className="eyebrow"><span />Crusades & outreaches</p><h2>Be there when the next outreach is announced.</h2><p>When a new crusade or outreach is confirmed, those on this list will hear first.</p></div>
+            <div className="events-heading"><p className="eyebrow">Crusades & outreaches</p><h2>Be there when the next outreach is announced.</h2><p>When a new crusade or outreach is confirmed, those on this list will hear first.</p></div>
             <div className="event-waitlist"><div className="event-waitlist__icon"><MapPinned size={23} /></div><p className="pastoral-kicker">Receive the call to gather</p><h3>Join the waitlist for our next event</h3><p>Be the first to know when our next crusade or outreach is announced.</p><MandateForm formName="Event Waitlist" submitLabel="Keep me informed" compact><Field label="Name"><input name="name" required placeholder="Your name" /></Field><Field label="Email"><input type="email" name="email" required placeholder="you@example.com" /></Field><Field label="WhatsApp number"><input type="tel" name="whatsapp" required placeholder="+234" /></Field></MandateForm></div>
           </div>
         </section>
@@ -324,14 +324,14 @@ export default function Home() {
 
         <section id="donate" className="donate-section journey-section" data-journey="Sow with joy">
           <div className="container donate-layout">
-            <div className="donate-copy"><p className="eyebrow eyebrow--gold"><span />Partner through giving</p><h2>Sow into <em>The Great Mandate.</em></h2><p>Your giving helps carry the Gospel and compassionate care to people, places and communities in need.</p><p className="giving-verse">“God loves a cheerful giver.” <span>2 Corinthians 9:7</span></p></div>
+            <div className="donate-copy"><p className="eyebrow eyebrow--gold">Partner through giving</p><h2>Sow into <em>The Great Mandate.</em></h2><p>Your giving helps carry the Gospel and compassionate care to people, places and communities in need.</p><p className="giving-verse">“God loves a cheerful giver.” <span>2 Corinthians 9:7</span></p></div>
             <div className="bank-card"><p className="pastoral-kicker">A gift placed in faithful hands</p><div className="bank-card__head"><HandCoins size={22} /><p>Bank transfer details</p></div><div className="bank-data"><span>Bank</span><strong>FCMB</strong></div><div className="bank-data"><span>Account name</span><strong>The Great Mandate Outreach Ministries</strong></div><div className="bank-data bank-data--account"><span>Account number</span><strong>2006711996</strong><button onClick={copyAccountNumber} aria-label="Copy account number">{accountCopied ? <Check size={17} /> : <Copy size={17} />}{accountCopied ? "Copied" : "Copy"}</button></div><div className="gateway-placeholder"><span>Online giving</span><p>Payment gateway space reserved for Paystack or Flutterwave.</p></div></div>
           </div>
         </section>
 
         <section id="contact" className="contact-section journey-section" data-journey="Stay connected">
           <div className="container contact-layout">
-            <div className="contact-copy"><p className="eyebrow"><span />Reach out</p><h2>Let us walk with you.</h2><p>For ministry enquiries, outreach partnerships or a conversation with the team, use the details below or send a message.</p><div className="contact-methods"><a href="mailto:solomonufuoma16@gmail.com"><Mail size={18} /><span><small>Email</small>solomonufuoma16@gmail.com</span></a><a href="tel:+2348106903151"><Phone size={18} /><span><small>Phone</small>+234 810 690 3151</span></a><a href="https://wa.me/2347050722808" target="_blank" rel="noreferrer"><MessageCircle size={18} /><span><small>WhatsApp</small>+234 705 072 2808</span></a></div></div>
+            <div className="contact-copy"><p className="eyebrow">Reach out</p><h2>Let us walk with you.</h2><p>For ministry enquiries, outreach partnerships or a conversation with the team, use the details below or send a message.</p><div className="contact-methods"><a href="mailto:solomonufuoma16@gmail.com"><Mail size={18} /><span><small>Email</small>solomonufuoma16@gmail.com</span></a><a href="tel:+2348106903151"><Phone size={18} /><span><small>Phone</small>+234 810 690 3151</span></a><a href="https://wa.me/2347050722808" target="_blank" rel="noreferrer"><MessageCircle size={18} /><span><small>WhatsApp</small>+234 705 072 2808</span></a></div></div>
             <div className="contact-form-wrap"><p className="pastoral-kicker">The team is ready to listen</p><p className="form-panel__title">Send a message</p><p className="form-panel__reassurance">Tell us how we may serve or stand with you.</p><MandateForm formName="Contact" submitLabel="Send a word to the team"><Field label="Your name"><input name="name" required placeholder="Your name" /></Field><Field label="Email address"><input type="email" name="email" required placeholder="you@example.com" /></Field><Field label="Message"><textarea name="message" rows={5} required placeholder="How may we serve you?" /></Field></MandateForm></div>
           </div>
         </section>

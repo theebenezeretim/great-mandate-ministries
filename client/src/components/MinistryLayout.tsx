@@ -43,7 +43,7 @@ export function PageHero({ eyebrow, title, lead, children }: { eyebrow: string; 
       <div className="page-hero__image" style={{ backgroundImage: `url(${hero})` }} />
       <div className="page-hero__veil" />
       <div className="container page-hero__content">
-        <p className="eyebrow eyebrow--hero"><span />{eyebrow}</p>
+        <p className="eyebrow eyebrow--hero">{eyebrow}</p>
         <div className="page-hero__cue"><span>Sacred journey</span><strong>{journeyNotes[eyebrow]}</strong></div>
         <h1>{title}</h1>
         <p>{lead}</p>
@@ -54,7 +54,7 @@ export function PageHero({ eyebrow, title, lead, children }: { eyebrow: string; 
 }
 
 export function SectionHeading({ eyebrow, title, copy }: { eyebrow: string; title: string; copy?: string }) {
-  return <div className="route-heading"><p className="eyebrow"><span />{eyebrow}</p><h2>{title}</h2>{copy ? <p>{copy}</p> : null}</div>;
+  return <div className="route-heading"><p className="eyebrow">{eyebrow}</p><h2>{title}</h2>{copy ? <p>{copy}</p> : null}</div>;
 }
 
 export function MinistryLayout({ children }: { children: ReactNode }) {
