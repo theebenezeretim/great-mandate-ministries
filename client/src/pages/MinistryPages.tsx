@@ -78,7 +78,7 @@ export function GalleryPage() {
       <PageHero eyebrow="Outreach gallery" title={<>A growing record of <em>service.</em></>} lead="Photographs and videos from verified ministry outreaches will be kept here as the work continues."><PageCta href="/outreaches">See the outreach work</PageCta></PageHero>
       <section className="route-section">
         <div className="container">
-          <div className="route-archive-intro"><SectionHeading eyebrow="The archive" title="Photos will be added as each outreach is documented." /><span>Verified ministry images only</span></div>
+          <div className="route-archive-intro"><SectionHeading eyebrow="The archive" title="Photos will be added as each outreach is documented." /><span>Verified ministry images and videos only</span></div>
           <div className="route-video-grid">
             {galleryVideos.map((video) => (
               <article className="route-video-card" key={video.src}>
