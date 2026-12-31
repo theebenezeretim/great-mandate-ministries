@@ -62,6 +62,7 @@ const outreachFocus = [
 
 const sermonLibraryUrl = "https://drive.google.com/drive/folders/1WaCH1Fa4zYt1rMyh223pfmOxmfeKUF8K";
 const testimonyVideo = { src: "/videos/testimony-2026.mp4", poster: "/videos/testimony-2026-poster.jpg" };
+const widowsVideo = { src: "/videos/widows-outreach.mp4", label: "Widows care outreach" };
 
 const sermons = [
   { title: "Wonders of Sowing into Kingdom Advancement Endeavours", href: "https://drive.google.com/file/d/1WlpeNHHjbj37OVms9cIxJB4xSl0zxHgE/view?usp=sharing" },
@@ -316,6 +317,17 @@ export default function Home() {
         <section id="gallery" className="gallery-section journey-section" data-journey="A living archive">
           <div className="container">
             <div className="gallery-header"><SectionIntro eyebrow="Outreach gallery" title="The work will speak for itself."><p>Actual outreach photographs will be added here as the ministry’s story continues to unfold.</p></SectionIntro><p className="gallery-header__note">Future photo archive</p></div>
+            <figure className="gallery-feature">
+              <video controls preload="metadata" playsInline aria-label="Widows care outreach video from The Great Mandate Outreach Ministries">
+                <source src={widowsVideo.src} type="video/mp4" />
+                Your browser does not support the video player.
+              </video>
+              <figcaption className="gallery-feature__caption">
+                <span>Outreach video</span>
+                <strong>{widowsVideo.label}</strong>
+                <p>Compassion expressed in practical service for widows in their distress.</p>
+              </figcaption>
+            </figure>
             <div className="gallery-grid">
               {galleryLabels.map((item, index) => <article className={`gallery-tile gallery-tile--${index + 1}`} key={item.label}><div className={`gallery-art gallery-art--${index + 1}`}><img src={item.src} alt={`The Great Mandate ${item.label} outreach`} /><span className="gallery-art__seal">TGMO · Archive</span></div><div><span>Authentic outreach photograph</span><strong>{item.label}</strong></div></article>)}
             </div>

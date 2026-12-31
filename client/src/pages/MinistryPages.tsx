@@ -42,6 +42,10 @@ const galleryPhotos = Array.from(
   { length: 15 },
   (_, index) => `${galleryPhotoBase}/outreach-${String(index + 1).padStart(2, "0")}.jpg`,
 );
+const galleryVideos = [
+  { src: "/videos/widows-outreach.mp4", label: "Widows care outreach", caption: "Care that strengthens dignity and hope." },
+  { src: "/videos/children-outreach.mp4", label: "Children outreach", caption: "A message of purpose for the next generation." },
+];
 // To re-add: Prison Visits, School Outreach, Crusades — append { label, src } here when photos are ready.
 
 function PageCta({ href, children, outline = false }: { href: string; children: React.ReactNode; outline?: boolean }) {
@@ -69,7 +73,37 @@ export function EventsPage() {
 }
 
 export function GalleryPage() {
-  return <MinistryLayout><PageHero eyebrow="Outreach gallery" title={<>A growing record of <em>service.</em></>} lead="Photographs and videos from verified ministry outreaches will be kept here as the work continues."><PageCta href="/outreaches">See the outreach work</PageCta></PageHero><section className="route-section"><div className="container"><div className="route-archive-intro"><SectionHeading eyebrow="The archive" title="Photos will be added as each outreach is documented." /><span>Verified ministry images only</span></div><div className="route-gallery-grid">{archive.map((item) => <article key={item.label}><div><img src={item.src} alt={`The Great Mandate ${item.label} outreach`} /></div><p>Authentic outreach photograph</p><h3>{item.label}</h3></article>)}</div><div className="route-photo-grid">{galleryPhotos.map((photo, index) => <figure key={photo}><img src={photo} alt={`The Great Mandate outreach moment ${index + 1}`} loading="lazy" /></figure>)}</div></div></section><section className="route-section route-section--blue"><div className="container route-two-column"><div><SectionHeading eyebrow="Share media" title="Do you have an approved photograph from an outreach?" /><p>Send it to the ministry team for review before it is added to this archive.</p></div><PageCta href="/contact">Contact the team</PageCta></div></section></MinistryLayout>;
+  return (
+    <MinistryLayout>
+      <PageHero eyebrow="Outreach gallery" title={<>A growing record of <em>service.</em></>} lead="Photographs and videos from verified ministry outreaches will be kept here as the work continues."><PageCta href="/outreaches">See the outreach work</PageCta></PageHero>
+      <section className="route-section">
+        <div className="container">
+          <div className="route-archive-intro"><SectionHeading eyebrow="The archive" title="Photos will be added as each outreach is documented." /><span>Verified ministry images only</span></div>
+          <div className="route-video-grid">
+            {galleryVideos.map((video) => (
+              <article className="route-video-card" key={video.src}>
+                <video controls preload="metadata" playsInline aria-label={`${video.label} video from The Great Mandate Outreach Ministries`}>
+                  <source src={video.src} type="video/mp4" />
+                  Your browser does not support the video player.
+                </video>
+                <p>Outreach video</p>
+                <h3>{video.label}</h3>
+                <span>{video.caption}</span>
+              </article>
+            ))}
+          </div>
+          <div className="route-gallery-grid">{archive.map((item) => <article key={item.label}><div><img src={item.src} alt={`The Great Mandate ${item.label} outreach`} /></div><p>Authentic outreach photograph</p><h3>{item.label}</h3></article>)}</div>
+          <div className="route-photo-grid">{galleryPhotos.map((photo, index) => <figure key={photo}><img src={photo} alt={`The Great Mandate outreach moment ${index + 1}`} loading="lazy" /></figure>)}</div>
+        </div>
+      </section>
+      <section className="route-section route-section--blue">
+        <div className="container route-two-column">
+          <div><SectionHeading eyebrow="Share media" title="Do you have an approved photograph from an outreach?" /><p>Send it to the ministry team for review before it is added to this archive.</p></div>
+          <PageCta href="/contact">Contact the team</PageCta>
+        </div>
+      </section>
+    </MinistryLayout>
+  );
 }
 
 export function PrayerPage() {
