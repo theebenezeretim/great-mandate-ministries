@@ -70,10 +70,10 @@ const sermons = [
 ];
 
 const galleryLabels = [
-  { label: "Market Evangelism", src: assets.marketEvangelism },
   { label: "Widows Care", src: assets.widowsCare },
   { label: "Orphanage Visits", src: assets.orphanageVisits },
 ];
+// Market Evangelism moved into the gallery-feature row above (video side by side).
 // To re-add: Prison Visits, School Outreach, Crusades — append { label, src } here when photos are ready.
 
 const ministryArms = [
@@ -322,6 +322,10 @@ export default function Home() {
                 <source src={widowsVideo.src} type="video/mp4" />
                 Your browser does not support the video player.
               </video>
+              <div className="gallery-feature__image">
+                <img src={assets.marketEvangelism} alt="The Great Mandate market evangelism outreach" />
+                <span className="gallery-feature__tag">Market evangelism</span>
+              </div>
               <figcaption className="gallery-feature__caption">
                 <span>Outreach video</span>
                 <strong>{widowsVideo.label}</strong>
